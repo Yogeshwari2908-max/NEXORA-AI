@@ -6,6 +6,15 @@ MindVault AI is a full-stack, AI-powered Personal Knowledge Management (PKM) pla
 
 ---
 
+## Live Deployment
+
+- **Web Application (Frontend):** https://frontend-production-18755e10.up.railway.app
+- **Backend API:** https://backend-production-bfa1144f.up.railway.app
+- **API Documentation (Swagger):** https://backend-production-bfa1144f.up.railway.app/docs
+- **Health Check:** https://backend-production-bfa1144f.up.railway.app/health
+
+---
+
 ## Key Capabilities
 
 - **Document Ingestion Engine**: Drag-and-drop multi-file upload supporting **PDF** (PyMuPDF + OCR fallback), **DOCX** (`python-docx`), **TXT**, **Markdown**, **CSV**, and **PNG/JPG** (RapidOCR). Includes SHA-256 duplicate detection, file signature & size validation, overlapping sentence-aware chunking with page preservation, and async background indexing (`uploaded` → `processing` → `indexed` / `failed`) with retry support.
