@@ -24,6 +24,10 @@ if config.config_file_name is not None:
 
 settings = get_settings()
 db_url = os.environ.get("DATABASE_URL") or settings.DATABASE_URL
+if db_url.startswith("postgres://"):
+    db_url = "postgresql+psycopg://" + db_url[len("postgres://") :]
+elif db_url.startswith("postgresql://"):
+    db_url = "postgresql+psycopg://" + db_url[len("postgresql://") :]
 config.set_main_option("sqlalchemy.url", db_url)
 
 target_metadata = Base.metadata
