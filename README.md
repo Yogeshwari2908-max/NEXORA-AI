@@ -2,6 +2,9 @@
 
 **Your Knowledge. Connected. Understood.**
 
+> **Live Website:** [https://frontend-production-18755e10.up.railway.app](https://frontend-production-18755e10.up.railway.app)  
+> **API Docs:** [https://backend-production-bfa1144f.up.railway.app/docs](https://backend-production-bfa1144f.up.railway.app/docs)
+
 MindVault AI is a full-stack, AI-powered Personal Knowledge Management (PKM) platform built with **Next.js (TypeScript + Tailwind CSS)**, **FastAPI (Python)**, **SQLAlchemy + Alembic**, **PostgreSQL + pgvector**, and **Sentence Transformers**.
 
 ---
